@@ -1,0 +1,493 @@
+[{
+  "_id": {
+    "$oid": "6438ffdd74446601d6fce96c"
+  },
+  "title": "Nhà thành phố Đà Nẵng",
+  "description": "Nhà mặt tiền thành phố đà nẵng, nằm trong khu quy hoạch sang trọng của dự án biệt thự.",
+  "price": 315000,
+  "address": "Đường nguyễn văn linh, Thành phố Đà Nẵng",
+  "city": "Đà Nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1%201x,%20https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2%202x"
+  ],
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T07:25:13.156Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T07:25:13.156Z"
+  },
+  "facilities": {
+    "bathrooms": "2",
+    "parking": "2",
+    "bedrooms": "10"
+  }
+},
+{
+  "_id": {
+    "$oid": "67e10453a4e430880e3c619f"
+  },
+  "title": "Căn hộ cao cấp Vinhome",
+  "description": "Căn hộ cao cấp Vinhome",
+  "price": {
+    "$numberLong": "160000"
+  },
+  "address": "856/21 Trường Chinh, Cẩm lệ, Đà nẵng",
+  "city": "Ho Chi Minh",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742799940/v6mahrcqgfxoqgsrk0hc.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742799940/l0mrebeyrtdrrp01z0eo.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742799940/uiutxl7utp4i15tfg7rp.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742799940/ubttrbvueajctstxg9zq.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742799941/fknzafib5j3dzkwrhkvn.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 12,
+    "parkings": 12,
+    "bathrooms": 2
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-24T07:05:55.158Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-24T07:05:55.158Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392e0bdfd90fb29e464fbc"
+  },
+  "title": "Villa Hội An",
+  "description": "Villa khu du lịch hội an, với view triệu đô trong khu du lịch quốc gia",
+  "price": 380000,
+  "address": "Hội an, Quảng nam",
+  "city": "Quảng nam",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/1127119/pexels-photo-1127119.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+  ],
+  "facilities": {
+    "bathrooms": "5",
+    "parking": "1",
+    "bedrooms": "4"
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:42:19.231Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:42:19.231Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67e0fa0b66c525ef3d938164"
+  },
+  "title": "Căn Hộ Cao Cấp",
+  "description": "Căn Hộ Cao Cấp",
+  "price": {
+    "$numberLong": "312000"
+  },
+  "address": "Bình Trung, Thăng Bình, Quảng Nam",
+  "city": "Ho Chi Minh",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742797308/sbmic8u4tj2fgtxq28pq.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742797308/um3zom0yddhbmfyh90vp.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 2,
+    "parkings": 2,
+    "bathrooms": 2
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-24T06:22:03.256Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-24T06:22:03.256Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67e27d8fdc7872ae3f4fa7ff"
+  },
+  "title": "Nhà sang trọng",
+  "description": "nằm ở hòa khánh đà nẵng",
+  "price": {
+    "$numberLong": "450000"
+  },
+  "address": "hoa khanh, da nang",
+  "city": "da nang",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742896460/awrrtmvz3m5m1kkekaob.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742896460/t2dwuaiz09y96gjgtjcz.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742896460/gxamopog7k9a2dt545iz.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742896461/em51psh1lol0xvi11cfw.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 5,
+    "parkings": 7,
+    "bathrooms": 7
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-25T09:55:26.832Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-25T09:55:26.832Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "681eb41a725179f6a2173af6"
+  },
+  "title": "biệt thự đà nẵng",
+  "description": "avxxxsd",
+  "price": {
+    "$numberLong": "99999999"
+  },
+  "address": "tôn đức thắng",
+  "city": "đà nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1746842588/rytxdc95gxp4q7qi8h3h.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 2,
+    "parkings": 2,
+    "bathrooms": 3
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-05-10T02:04:10.179Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T02:04:10.179Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "681dfbc345b9a0cbe1638bde"
+  },
+  "title": "Nhà  đẹp quá",
+  "description": "đẹp",
+  "price": {
+    "$numberLong": "100000"
+  },
+  "address": "11 sơn trà",
+  "city": "Thành phố đà nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1746795372/vkikw6bwgz8r1u0kuwid.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1763953050/gopl8emsft18sznbwinp.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1763953058/bcmxq7lbsycb9hlbf8c4.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 2,
+    "parkings": 2,
+    "bathrooms": 2
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-05-09T12:57:39.441Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-24T02:59:58.901Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392e69dfd90fb29e464fc1"
+  },
+  "title": "Biệt thự trung tâm Đà Nẵng",
+  "description": "Diện tích biệt thự lớn, nằm ở trung tâm đà nẵng, với thiết kế sang trọng và quy mô diện tích lớn, làm nổi bật nét đẹp của ngôi nhà",
+  "price": 200000,
+  "address": "Đường biệt thự, Đà Nẵng",
+  "city": "Đà Nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://st.hzcdn.com/simgs/pictures/exteriors/builders-in-kochi-creo-homes-pvt-ltd-img~a751d25e0d2ef808_4-0254-1-cb5c87b.jpg"
+  ],
+  "facilities": {
+    "bathrooms": "5",
+    "parking": "1",
+    "bedrooms": "4"
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:43:53.665Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:43:53.665Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6439001c74446601d6fce96d"
+  },
+  "title": "Nhà biệt thự khu Sơn Trà",
+  "description": "Lô 33 đường biệt thự sơn trà, nhà thiết kế cổ điển nhưng k  kém phần hiện đại quý tộc.",
+  "price": 485000,
+  "address": "33 Sơn trà, Đà Nẵng",
+  "city": "Đà nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+  ],
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T07:26:20.051Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T07:26:20.051Z"
+  },
+  "facilities": {
+    "bathrooms": "3",
+    "parking": "1",
+    "bedrooms": "2"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392e57dfd90fb29e464fc0"
+  },
+  "title": "Biệt thự view biển Đà Nẵng",
+  "description": "Nằm trên khu du  lịch sinh thái Sơn trà, với kiến trúc rộng lớn, biệt thự mang hình dáng sang trọng gồm đầy đủ các tiện nghi mà view hướng về biển.",
+  "price": 450000,
+  "address": "Đường biệt thự, Sơn Trà, Đà Nẵng",
+  "city": "Đà Nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://www.hollywoodreporter.com/wp-content/uploads/2023/03/image_h_01-H-2023.jpg"
+  ],
+  "facilities": {
+    "bathrooms": "3",
+    "parking": "1",
+    "bedrooms": "4"
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:43:35.761Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:43:35.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392df2dfd90fb29e464fbb"
+  },
+  "title": "Biệt thự Hội An",
+  "description": "Biệt thự nằm ở khu du lịch hội an trong Miền đất Quảng Nam, với thiết kế đơn giản và snag trọng, là lựa chọn phù hợp cho các dự án hay công ty.",
+  "price": 300000,
+  "address": "Đường Hội An, Quảng NAm",
+  "city": "Quảng Nam",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+  ],
+  "facilities": {
+    "bathrooms": "7",
+    "parking": "2",
+    "bedrooms": "10"
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2005-04-14T10:41:54.156Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:41:54.156Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392e1edfd90fb29e464fbd"
+  },
+  "title": "Nhà Sang trọng",
+  "description": "Nhà thiết kế trong khu quy hoạch liên chiểu Đà Nẵng, với thiết kế sang trọng giúp nổi bật ngôi nhà",
+  "price": 150000,
+  "address": "Đường Ngô Văn Sở, Đà Nẵng",
+  "city": "Đà Nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/7031406/pexels-photo-7031406.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+  ],
+  "facilities": {
+    "bathrooms": "2",
+    "parking": "1",
+    "bedrooms": "3"
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:42:37.946Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:42:37.946Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392d67dfd90fb29e464fb8"
+  },
+  "title": "Biệt thự Trung tâm đà nẵng",
+  "description": "Biệt thự nằm ở trung tâm Đà nẵng, với thiết kế sang trọng sân vườn rộng để ô tô và nằm trong khu trung tâm thương mại lớn",
+  "price": 475000,
+  "address": "Đường Nguyễn Văn Linh, Đà Nẵng",
+  "city": "Đà nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://3.bp.blogspot.com/-84l-BoUL090/VTDHcQzSTNI/AAAAAAAAuHI/Khftta_CF5E/s1920/wow-home-design.jpg"
+  ],
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:39:35.044Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:39:35.044Z"
+  },
+  "facilities": {
+    "bathrooms": "5",
+    "parking": "1",
+    "bedrooms": "4"
+  }
+},
+{
+  "_id": {
+    "$oid": "643a30b60c4348510952923a"
+  },
+  "title": "Nhà Quảng Ngãi",
+  "description": "Nhà Mặt tiền, rộng rãi thiết kế theo kiến trúc cỗ xưa, quý phái",
+  "price": 290000,
+  "address": "Lý Sơn, Quảng ngãi",
+  "city": "Hà Nội",
+  "country": "Vietnam",
+  "image": [
+    "https://i.pinimg.com/originals/89/56/5c/89565c305737e1da2a1a5b62600fbcd4.jpg"
+  ],
+  "facilities": {
+    "bathrooms": "5",
+    "parking": "1",
+    "bedrooms": "4"
+  },
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-15T05:05:58.189Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-15T05:05:58.189Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67e11eeafac4c5164da7e541"
+  },
+  "title": "Căn Hộ Sơn Trà",
+  "description": "Căn Hộ Sơn Trà",
+  "price": {
+    "$numberLong": "310000"
+  },
+  "address": "123 Son Tra",
+  "city": "Da Nag",
+  "country": "Vietnam",
+  "image": [
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742806742/bqoaemqisowwo37plqul.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742806742/lqvimgfdjl7wdfkpa0mj.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742806743/i7r1xl6fgbkod06kgasp.jpg",
+    "https://res.cloudinary.com/dsfjouri0/image/upload/v1742806743/gte1l3uvmpx1xlffauso.jpg"
+  ],
+  "facilities": {
+    "bedrooms": 12,
+    "parkings": 12,
+    "bathrooms": 12
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-24T08:59:22.748Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-24T08:59:22.748Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392d39dfd90fb29e464fb7"
+  },
+  "title": "Nhà biệt thự sơn trà",
+  "description": "Lô 34 đường biệt thự sơn trà, nhà thiết kế theo phng cách phương tây, sang trọng và  thoáng mát ",
+  "price": 270000,
+  "address": "34 đường sơn trà, đà nẵng",
+  "city": "Đà nẵng",
+  "country": "Vietnam",
+  "image": [
+    "https://lovehomedesigns.com/wp-content/uploads/2022/01/cute-house-012522.jpg"
+  ],
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:38:48.762Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:38:48.762Z"
+  },
+  "facilities": {
+    "bathrooms": "2",
+    "parking": "1",
+    "bedrooms": "5"
+  }
+},
+{
+  "_id": {
+    "$oid": "64392e46dfd90fb29e464fbf"
+  },
+  "title": "Biệt Thự Ngọc Bảo viên",
+  "description": "Biệt thự sang trọng, nằm trong trung tâm Quảng Ngãi trong khu quy hoạch ngọc bảo viên với những biệt thự biệt phủ với giá trị hàng trăm triệu đô la",
+  "price": 450000,
+  "address": "Đường biệt thự, Quảng Ngãi",
+  "city": "Quảng Ngãi",
+  "country": "Vietnam",
+  "image": [
+    "https://images.pexels.com/photos/208736/pexels-photo-208736.jpeg"
+  ],
+  "facilities": {
+    "bathrooms": "2",
+    "parking": "1",
+    "bedrooms": "2"
+  },
+  "userEmail": "thuongvinhquy11b9nh1@gmail.com",
+  "createdAt": {
+    "$date": "2025-04-14T10:43:18.186Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-14T10:43:18.186Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6439011d74446601d6fce96f"
+  },
+  "title": "Biệt thự Blue Horizon",
+  "description": "Nằm trong khu biệt thự mới kinh doanh tại ngọc bảo viên thành phố đà nẵng, thiết kế cổ điển nà không kém phần sang trọng",
+  "price": 490000,
+  "address": "Lô 79 ngọc bảo viên, thành phố quảng ngãi",
+  "city": "Quảng Ngãi",
+  "country": "Vietnam",
+  "image": [
+    "https://media.istockphoto.com/id/1184625380/photo/large-modern-expensive-home.jpg?s=612x612&w=0&k=20&c=TuX7dnAQvrxt02_BMnlgtVMMdvBLmh3gcXL1bPnobP8="
+  ],
+  "userEmail": "tinzdrazx@gmail.com",
+  "createdAt": {
+    "$date": "2025-03-14T07:30:36.761Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-14T07:30:36.761Z"
+  },
+  "facilities": {
+    "bathrooms": "2",
+    "parking": "1",
+    "bedrooms": "3"
+  }
+}]

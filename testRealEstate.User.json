@@ -1,0 +1,86 @@
+[{
+  "_id": {
+    "$oid": "67d57a7d09f21dc3cf176f9b"
+  },
+  "email": "thuongvinhquy11b9nh1@gmail.com",
+  "bookedVisits": [
+    {
+      "id": "681eb41a725179f6a2173af6",
+      "date": "31/10/2025"
+    }
+  ],
+  "favResidenciesID": [
+    {
+      "$oid": "67d58161c324be8464b34d4d"
+    },
+    {
+      "$oid": "67d584a76e417f7df3336881"
+    },
+    {
+      "$oid": "64392e32dfd90fb29e464fbe"
+    },
+    {
+      "$oid": "643900fa74446601d6fce96e"
+    },
+    {
+      "$oid": "67e0fa0b66c525ef3d938164"
+    },
+    {
+      "$oid": "67e10453a4e430880e3c619f"
+    },
+    {
+      "$oid": "64392e57dfd90fb29e464fc0"
+    },
+    {
+      "$oid": "64392e1edfd90fb29e464fbd"
+    },
+    "64392e69dfd90fb29e464fc1"
+  ],
+  "createdAt": "2025-08-08T08:20:24.865Z",
+  "updatedAt": "2025-08-08T08:20:24.865Z"
+},
+{
+  "_id": {
+    "$oid": "67d902466ef433d7616b410f"
+  },
+  "email": "tinzdrazx@gmail.com",
+  "bookedVisits": [
+    {
+      "id": "681dfbc345b9a0cbe1638bde",
+      "date": "28/05/2025"
+    }
+  ],
+  "favResidenciesID": [
+    {
+      "$oid": "643a30b60c4348510952923a"
+    },
+    {
+      "$oid": "6460802e05fa5b3fd0527f65"
+    },
+    {
+      "$oid": "645e27938b90ba42adbed599"
+    },
+    {
+      "$oid": "645cd0d8616ffb7ce699bb8e"
+    },
+    {
+      "$oid": "67e11eeafac4c5164da7e541"
+    }
+  ],
+  "createdAt": "2025-08-08T08:20:24.865Z",
+  "updatedAt": "2025-08-08T08:20:24.865Z"
+},
+{
+  "_id": {
+    "$oid": "67db7c98ca01a1cd306565df"
+  },
+  "email": "hovinh1003@gmail.com",
+  "bookedVisits": [
+    {
+      "id": "67e0fa0b66c525ef3d938164",
+      "date": "25/03/2025"
+    }
+  ],
+  "createdAt": "2025-08-08T08:20:24.865Z",
+  "updatedAt": "2025-08-08T08:20:24.865Z"
+}]

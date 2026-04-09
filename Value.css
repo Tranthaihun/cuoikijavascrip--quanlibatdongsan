@@ -1,0 +1,71 @@
+.value-section {
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Grid chứa các item trên 1 hàng ngang */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Chia 2 cột */
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card của từng item */
+.feature-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  cursor: pointer;
+  padding: 20px;
+  text-align: left;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Header của mỗi card */
+.feature-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.icon {
+  font-size: 24px;
+}
+
+/* Chi tiết mở rộng */
+.feature-detail {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.detail-text {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .feature-grid {
+    grid-template-columns: repeat(1, 1fr); /* Xuống 1 cột nếu màn hình nhỏ */
+  }
+}
